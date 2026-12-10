@@ -14,7 +14,9 @@ Dashboard de análise de vendas em Power BI com base fictícia
 
 &#x20;  - \*\*Visual:\*\* Cartão de KPI (`Total de Vendas`) na Página 1.
 
-2\. \*\*Quantas vendas foram realizadas por categoria de produto?\*\*
+2. **Quantas vendas foram realizadas por categoria de produto?**
+   - **Resultado:** **Suprimentos** lidera com **31,27 mil** vendas (60,97%), seguida por **Tecnologia** com **10,14 mil** (19,77%) e **Móveis** com **9,88 mil** (19,26%).
+   - **Visual:** Gráfico de Pizza (`Vendas por Categoria de Produto`) na Página 1.
 
 3\. \*\*Quantas vendas foram realizadas por país considerando a prioridade de
 
