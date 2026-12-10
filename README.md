@@ -29,11 +29,10 @@ Dashboard de análise de vendas em Power BI com base fictícia
    - **Visual:** Mapa de Bolhas (`Média de Vendas`).
 
 
-## Observação
+## Recursos Interativos e Filtros
 
-Este Dashboard deve dar ao usuário a possibilidade de filtrar os dados por ano, por
-
-segmento e por país.
+- **Segmentação de Dados:** Filtros dinâmicos na lateral esquerda por **Ano**, **Segmento** (*Consumidor*, *Corporativo*, *Home Office*) e **País**.
+- **Filtro Visual no Mapa:** Exibição focada exclusivamente nos países com média de valor de venda superior a **400**, destacando os mercados de maior ticket médio.
 
 
 
